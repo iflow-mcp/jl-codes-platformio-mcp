@@ -1,11 +1,11 @@
 {
-  "name": "platformio-mcp-server",
+  "name": "@iflow-mcp/jl-codes-platformio-mcp-server",
   "version": "1.0.0",
   "description": "A board-agnostic MCP server for PlatformIO embedded development - supports 1000+ boards across 30+ platforms",
   "type": "module",
   "main": "build/index.js",
   "bin": {
-    "platformio-mcp-server": "build/index.js"
+    "iflow-mcp_jl-codes-platformio-mcp-server": "build/index.js"
   },
   "scripts": {
     "build": "tsc",
